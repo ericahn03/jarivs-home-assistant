@@ -1,0 +1,68 @@
+[
+  {
+    "status" : "updated now nowno",
+    "name" : "1",
+    "room" : {
+      "$oid" : "8ddc815ef2fac80e28525b49"
+    },
+    "_id" : {
+      "$oid" : "0f10120321ca26be74095502"
+    },
+    "type" : "unknown"
+  },
+  {
+    "status" : "off",
+    "_id" : {
+      "$oid" : "671e872f5217c3c81d2626a9"
+    },
+    "name" : "main light",
+    "room" : {
+      "$oid" : "671e88445217c3c81d2626ab"
+    },
+    "type" : "light"
+  },
+  {
+    "type" : "ac",
+    "_id" : {
+      "$oid" : "671e88db5217c3c81d2626ad"
+    },
+    "room" : {
+      "$oid" : "671e885b5217c3c81d2626ac"
+    },
+    "status" : "60",
+    "name" : "air conditioner"
+  },
+  {
+    "status" : "ON",
+    "room" : {
+      "$oid" : "d945e80f26cfa8dc670de192"
+    },
+    "_id" : {
+      "$oid" : "0076a9ace73dfb26976fb2bb"
+    },
+    "name" : "TV",
+    "type" : "unknown"
+  },
+  {
+    "room" : {
+      "$oid" : "671e88105217c3c81d2626aa"
+    },
+    "_id" : {
+      "$oid" : "671e86fc5217c3c81d2626a8"
+    },
+    "status" : "on",
+    "name" : "nightstand light",
+    "type" : "light"
+  },
+  {
+    "type" : "light",
+    "status" : "on",
+    "name" : "light1",
+    "_id" : {
+      "$oid" : "671e86985217c3c81d2626a7"
+    },
+    "room" : {
+      "$oid" : "671e88105217c3c81d2626aa"
+    }
+  }
+]

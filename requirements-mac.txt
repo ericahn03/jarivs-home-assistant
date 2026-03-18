@@ -1,0 +1,161 @@
+absl-py==2.1.0
+aiohappyeyeballs==2.4.3
+aiohttp==3.10.10
+aiosignal==1.3.1
+annotated-types @ file:///home/conda/feedstock_root/build_artifacts/annotated-types_1716290248287/work
+anyascii==0.3.2
+anyio==4.6.2.post1
+async-timeout==4.0.3
+asyncclick==8.1.7.2
+attrs==24.2.0
+audioread==3.0.1
+babel==2.16.0
+bangla==0.0.2
+blinker==1.8.2
+blis @ file:///Users/runner/miniforge3/conda-bld/cython-blis_1696148870936/work
+bnnumerizer==0.0.2
+bnunicodenormalizer==0.1.7
+Brotli @ file:///Users/runner/miniforge3/conda-bld/brotli-split_1725267521616/work
+catalogue @ file:///Users/runner/miniforge3/conda-bld/catalogue_1695626388722/work
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1725278078093/work/certifi
+cffi @ file:///Users/runner/miniforge3/conda-bld/cffi_1725560582645/work
+charset-normalizer @ file:///home/conda/feedstock_root/build_artifacts/charset-normalizer_1728479282467/work
+click @ file:///home/conda/feedstock_root/build_artifacts/click_1692311806742/work
+cloudpathlib @ file:///home/conda/feedstock_root/build_artifacts/cloudpathlib-meta_1725397841369/work
+colorama @ file:///home/conda/feedstock_root/build_artifacts/colorama_1666700638685/work
+confection @ file:///Users/runner/miniforge3/conda-bld/confection_1701179166256/work
+contourpy==1.2.1
+coqpit==0.0.17
+cryptography==43.0.3
+cycler==0.12.1
+cymem @ file:///Users/runner/miniforge3/conda-bld/cymem_1728451935182/work
+Cython==3.0.11
+dateparser==1.1.8
+decorator==5.1.1
+dnspython==2.7.0
+docopt==0.6.2
+einops==0.8.0
+encodec==0.1.1
+exceptiongroup==1.2.2
+filelock==3.16.1
+Flask==3.0.3
+fonttools==4.54.1
+frozenlist==1.4.1
+fsspec==2024.9.0
+g2pkk==0.1.2
+gensim==3.8.1
+grpcio==1.66.2
+gruut==2.2.3
+gruut-ipa==0.13.0
+gruut_lang_de==2.0.1
+gruut_lang_en==2.0.1
+gruut_lang_es==2.0.1
+gruut_lang_fr==2.0.2
+h2 @ file:///home/conda/feedstock_root/build_artifacts/h2_1634280454336/work
+hangul-romanize==0.1.0
+hpack==4.0.0
+huggingface-hub==0.25.2
+hyperframe @ file:///home/conda/feedstock_root/build_artifacts/hyperframe_1619110129307/work
+idna @ file:///home/conda/feedstock_root/build_artifacts/idna_1726459485162/work
+inflect==7.4.0
+itsdangerous==2.2.0
+jamo==0.4.1
+jieba==0.42.1
+Jinja2 @ file:///home/conda/feedstock_root/build_artifacts/jinja2_1715127149914/work
+joblib==1.4.2
+jsonlines==1.2.0
+kiwisolver==1.4.7
+langcodes @ file:///home/conda/feedstock_root/build_artifacts/langcodes_1727275653768/work
+language_data @ file:///home/conda/feedstock_root/build_artifacts/language-data_1714193818885/work
+lazy_loader==0.4
+librosa==0.10.0
+llamaapi==0.1.36
+llvmlite==0.43.0
+marisa-trie @ file:///Users/runner/miniforge3/conda-bld/marisa-trie_1728409601931/work
+Markdown==3.7
+markdown-it-py @ file:///home/conda/feedstock_root/build_artifacts/markdown-it-py_1686175045316/work
+MarkupSafe @ file:///Users/runner/miniforge3/conda-bld/markupsafe_1728489102363/work
+matplotlib==3.8.4
+mdurl @ file:///home/conda/feedstock_root/build_artifacts/mdurl_1704317613764/work
+more-itertools==10.5.0
+mpmath==1.3.0
+msgpack==1.1.0
+multidict==6.1.0
+murmurhash @ file:///Users/runner/miniforge3/conda-bld/murmurhash_1728933011894/work
+nest-asyncio==1.6.0
+networkx==2.8.8
+nltk==3.9.1
+num2words==0.5.13
+numba==0.60.0
+numpy==1.22.0
+openai-whisper==20240930
+packaging @ file:///home/conda/feedstock_root/build_artifacts/packaging_1718189413536/work
+pandas==1.5.3
+pillow==11.0.0
+platformdirs==4.3.6
+pooch==1.8.2
+preshed @ file:///Users/runner/miniforge3/conda-bld/preshed_1728945665099/work
+propcache==0.2.0
+protobuf==5.28.2
+psutil==6.0.0
+pycparser @ file:///home/conda/feedstock_root/build_artifacts/pycparser_1711811537435/work
+pydantic @ file:///home/conda/feedstock_root/build_artifacts/pydantic_1726601062926/work
+pydantic_core @ file:///Users/runner/miniforge3/conda-bld/pydantic-core_1726524985999/work
+Pygments @ file:///home/conda/feedstock_root/build_artifacts/pygments_1714846767233/work
+pymongo==4.10.1
+pynndescent==0.5.13
+pyparsing==3.2.0
+pypinyin==0.53.0
+pysbd==0.3.4
+PySocks @ file:///home/conda/feedstock_root/build_artifacts/pysocks_1661604839144/work
+python-crfsuite==0.9.11
+python-dateutil==2.9.0.post0
+pytz==2024.2
+PyYAML==6.0.2
+regex==2024.9.11
+requests @ file:///home/conda/feedstock_root/build_artifacts/requests_1717057054362/work
+rich @ file:///home/conda/feedstock_root/build_artifacts/rich_1728057819683/work/dist
+safetensors==0.4.5
+scikit-learn==1.5.2
+scipy==1.11.4
+shellingham @ file:///home/conda/feedstock_root/build_artifacts/shellingham_1698144360966/work
+six==1.16.0
+smart_open @ file:///home/conda/feedstock_root/build_artifacts/smart_open_1728143129233/work/dist
+sniffio==1.3.1
+sounddevice==0.5.1
+soundfile==0.12.1
+soxr==0.5.0.post1
+spacy @ file:///Users/runner/miniforge3/conda-bld/spacy_1727007398187/work
+spacy-legacy @ file:///home/conda/feedstock_root/build_artifacts/spacy-legacy_1674550301837/work
+spacy-loggers @ file:///home/conda/feedstock_root/build_artifacts/spacy-loggers_1694527114282/work
+srsly @ file:///Users/runner/miniforge3/conda-bld/srsly_1695654173572/work
+SudachiDict-core==20240716
+SudachiPy==0.6.8
+sympy==1.13.3
+tensorboard==2.18.0
+tensorboard-data-server==0.7.2
+thinc @ file:///Users/runner/miniforge3/conda-bld/thinc_1720971401283/work
+threadpoolctl==3.5.0
+tiktoken==0.8.0
+tokenizers==0.20.1
+torch==2.2.2
+torchaudio==2.2.2
+tqdm @ file:///home/conda/feedstock_root/build_artifacts/tqdm_1722737464726/work
+trainer==0.0.36
+transformers==4.45.2
+TTS==0.22.0
+typeguard==4.3.0
+typer==0.12.5
+typer-slim==0.12.5
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/typing_extensions_1717802530399/work
+tzlocal==5.2
+umap-learn==0.5.6
+Unidecode==1.3.8
+urllib3 @ file:///home/conda/feedstock_root/build_artifacts/urllib3_1726496430923/work
+wasabi @ file:///Users/runner/miniforge3/conda-bld/wasabi_1715409705884/work
+Wave==0.0.2
+weasel @ file:///home/conda/feedstock_root/build_artifacts/weasel_1719987001521/work
+Werkzeug==3.0.4
+wrapt @ file:///Users/runner/miniforge3/conda-bld/wrapt_1724957951990/work
+yarl==1.15.3
+zstandard==0.23.0
